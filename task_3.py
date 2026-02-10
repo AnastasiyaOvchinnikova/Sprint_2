@@ -8,7 +8,7 @@ class PointsForPlace:
             print(f"Спортсмен не может занять нулевое или отрицательное место")
         else:
             points = 101 - place
-            return points
+        return points
         
 
 class PointsForMeters:
@@ -19,7 +19,7 @@ class PointsForMeters:
             print(f"Количество метров не может быть отрицательным")
         else:
              points = meters * 0.5
-             return points
+        return points
     
 
 class TotalPoints(PointsForPlace, PointsForMeters):
